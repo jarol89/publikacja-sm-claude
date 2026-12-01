@@ -1,0 +1,14 @@
+{
+  "name": "publikacja-sm",
+  "description": "Skill dla Claude do publikowania filmów w social mediach przez Metricool",
+  "owner": {
+    "name": "publikacja-sm"
+  },
+  "plugins": [
+    {
+      "name": "publikacja-sm",
+      "source": "./plugins/publikacja-sm",
+      "description": "Publikacja filmów na YouTube, Instagram, Facebook i wizytówkę Google przez Metricool — opisy pod każdą platformę i miniatury z tytułem."
+    }
+  ]
+}
