@@ -1,0 +1,31 @@
+name: Zbuduj ZIP skilla
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "plugins/publikacja-sm/skills/**"
+      - ".github/workflows/zip.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Spakuj skill
+        run: |
+          cd plugins/publikacja-sm/skills
+          zip -r "$GITHUB_WORKSPACE/publikacja-sm.zip" publikacja-sm
+      - name: Opublikuj w Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(date -u +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" publikacja-sm.zip \
+            --title "publikacja-sm $TAG" \
+            --notes "Plik ZIP do wgrania w Claude: Customize → Skills → + → Upload a skill." \
+            --latest
