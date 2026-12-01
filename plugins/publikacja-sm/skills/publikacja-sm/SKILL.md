@@ -64,6 +64,7 @@ Szukaj w folderze: `parentId = '<ID_FOLDERU>' and mimeType contains 'video/'`, s
 - **Styl portfolio:** „Zrealizowaliśmy dla…”. Co powstało, dla kogo, czym zajmuje się klient, jak było kręcone.
 - **Styl marka:** opisy promujące własną ofertę firmy.
 - W obu stylach trzymaj się konkretów. Sprzęt i technikę wymieniaj tylko wtedy, gdy wynikają z filmu albo od użytkownika. Bez pustych przymiotników („niesamowity”, „wyjątkowy”).
+- **Myślniki:** w tytułach, opisach, tagach i tekście na miniaturach nigdy nie używaj długich myślników (— ani –). Zamiast nich zawsze wstawiaj krótki znak `-`. Przed pokazaniem tekstów użytkownikowi sprawdź, czy nie zostały żadne długie myślniki.
 
 Opisy pod platformy:
 - **YouTube:** tytuł do około 70 znaków. Opis w 2–3 akapitach pod wyszukiwarkę, z linkiem do `STRONA_WWW`. Od 5 do 10 tagów. `madeForKids: false`, chyba że użytkownik powie inaczej.
